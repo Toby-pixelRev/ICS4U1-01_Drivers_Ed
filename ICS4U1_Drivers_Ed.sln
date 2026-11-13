@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29728.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ICS4U1_Drivers_Ed", "ICS4U1_Drivers_Ed\ICS4U1_Drivers_Ed.csproj", "{CA080F54-A865-4494-BB23-1572E0816888}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA080F54-A865-4494-BB23-1572E0816888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA080F54-A865-4494-BB23-1572E0816888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA080F54-A865-4494-BB23-1572E0816888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA080F54-A865-4494-BB23-1572E0816888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C86FB03D-8227-4375-A06D-4454B69BBAAF}
+	EndGlobalSection
+EndGlobal
